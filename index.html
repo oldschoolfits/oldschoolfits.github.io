@@ -211,7 +211,7 @@ const D4 = [
   ["1 · £50", [["Jacket","True Face Hooded Puffer Jacket, Black","B0D481D215"],["Top","Fruit of the Loom White Tee","B00UXFZFGG"],["Trousers","Fleece Cuffed Joggers, Black","B0DJ37JWWZ"],["Shoes","Slip-On Knit Trainers, Black","B09M7NHDMB"],["Mask","Achiou Balaclava, Black","B07PFGMG5F"]]],
   ["2 · £100", [["Jacket","Jack & Jones Hero Puffer Jacket","B0B5Y4Z6GB"],["Top","Regatta Thompson Half-Zip Fleece, Black","B003AOAEW2"],["Trousers","Amazon Essentials Straight-Fit Jeans, Black","B07BJKTXVL"],["Shoes","Vans Ward, Black/Black","B0721ZS4YT"]]],
   ["3 · £150", [["Jacket","Padded Country Wax Jacket, Olive","B079JYSNZ7"],["Top","Calvin Klein Half-Zip Jumper, Charcoal","B0CJM7NCG2"],["Trousers","Amazon Essentials Slim Chinos, Stone","B07BJL2VS3"],["Shoes","Bruno Marc Suede Chukka Boots, Dark Brown","B015EW2MH2"]]],
-  ["4 · £200", [["Jacket","Columbia Powder Lite II Puffer","B0GFNP6KF8"],["Top","Champion Hoodie, Navy","B078H7WKN9"],["Trousers","Levi's 501 Original Fit Jeans","B001GT1WAG"],["Shoes","New Balance 574, Black","B093QLRTJY"]]]
+  ["4 · £200", [["Jacket","Columbia Powder Lite II Puffer","B0GFNP6KF8"],["Top","Champion Hoodie, Navy","B078H7WKN9"],["Trousers","Levi's 501 Original Fit Jeans","B001QOC56Q"],["Shoes","New Balance 574, Black","B093QLRTJY"]]]
 ];
 const D5 = [
   ["1 · Camel & Navy", [["Jacket","A1 Fashion Goods Real Suede Bomber, Tan","B096STJLPM"],["Top","COOFANDY Knitted Polo Jumper, Cream","B0D5BC5N9F"],["Trousers","Amazon Essentials Slim-Fit Chino, Navy","B07BJL6XWB"],["Shoes","Suede Penny Loafers, Brown","B07KM2R762"]]],
@@ -302,8 +302,17 @@ const D17 = [
   ["5 · Cartoon hoodie → all black", [["Overcoat","Amazon Essentials Double-Breasted Long Coat, Black","B0FF5DPHT9"],["Suit","3-Piece Slim Fit Suit, Charcoal Grey","B0DDJNDSP7"],["Fedora","Hand Made Wool Felt Fedora, Black","B08BTS4QGL"]]]
 ];
 
+const D18 = [
+  ["A · Coat + hood", [["Coat", "Amazon Essentials Double-Breasted Wool-Blend Long Coat, Charcoal", "B0FF5DQCC2"], ["Hoodie", "Fruit of the Loom Classic Hooded Sweatshirt (pick dark grey)", "B00OB0ZKMI"], ["Cap", "Plain Cotton Baseball Cap, Grey", "B08JPV8XD8"], ["Trousers", "FEDTOSING Pleated Wide-Leg Trousers (pick haze grey)", "B0FN3ZZ41S"], ["Loafers", "Bruno Marc Penny Loafers (pick black)", "B0C6QW5RHR"]]],
+  ["B · Wax", [["Jacket", "Padded Country Wax Jacket, Olive", "B079JYSNZ7"], ["Top", "Calvin Klein Half-Zip Jumper, Charcoal", "B0CJM7NCG2"], ["Jeans", "Levi's 501 Original Fit Jeans, One Wash", "B001QOC56Q"], ["Boots", "Bruno Marc Suede Chukka Boots, Dark Brown", "B015EW2MH2"], ["Cap", "Plain Cotton Baseball Cap, Grey", "B08JPV8XD8"]]],
+  ["C · Puffer", [["Jacket", "Spindle Padded Quilted Puffer Jacket, Black", "B0FWVC3FW8"], ["Top", "Calvin Klein Half-Zip Jumper, Charcoal", "B0CJM7NCG2"], ["Jeans", "Levi's 501 Original Fit Jeans, One Wash", "B001QOC56Q"], ["Boots", "Bruno Marc Suede Chukka Boots, Dark Brown", "B015EW2MH2"], ["Cap", "Plain Cotton Baseball Cap, Grey", "B08JPV8XD8"]]],
+  ["D · Parka", [["Jacket", "Thermal Fleece-Lined Parka, Fur-Trim Hood (pick khaki)", "B0GX9KVFB3"], ["Top", "Calvin Klein Half-Zip Jumper, Charcoal", "B0CJM7NCG2"], ["Jeans", "Levi's 501 Original Fit Jeans, One Wash", "B001QOC56Q"], ["Boots", "Bruno Marc Suede Chukka Boots, Dark Brown", "B015EW2MH2"], ["Cap", "Plain Cotton Baseball Cap, Grey", "B08JPV8XD8"]]],
+  ["E · Aviator", [["Jacket", "Leatherick Brown Leather Aviator Jacket, Shearling Style", "B09JGNNF9D"], ["Top", "Calvin Klein Half-Zip Jumper, Charcoal", "B0CJM7NCG2"], ["Jeans", "Levi's 501 Original Fit Jeans, One Wash", "B001QOC56Q"], ["Boots", "Bruno Marc Suede Chukka Boots, Dark Brown", "B015EW2MH2"], ["Cap", "Plain Cotton Baseball Cap, Grey", "B08JPV8XD8"]]]
+];
+
 /* reels, newest first. id = the old #anchor used in captions (keep them). */
 const REELS = [
+  {id:"coats",    d:D18, n:18, t:"London rain · 5 coats, one walk",        s:["casual","weather"],     img:"img/d18.jpg"},
   {id:"upgrade",  d:D17, n:17, t:"Same man. Better clothes. · 5 upgrades", s:["oldmoney","tailoring"], img:"img/d17.jpg"},
   {id:"hood",     d:D16, n:16, t:"Hood season · cigar + hood walk",        s:["casual","weather"],     img:"img/d16.jpg"},
   {id:"price",    d:D15, n:15, t:"Guess the price · £53 to £3,080 tracksuits", s:["street","budget"], img:"img/d15.jpg"},
