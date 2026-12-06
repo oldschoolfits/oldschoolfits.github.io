@@ -310,8 +310,18 @@ const D18 = [
   ["E · Aviator", [["Jacket", "Leatherick Brown Leather Aviator Jacket, Shearling Style", "B09JGNNF9D"], ["Top", "Calvin Klein Half-Zip Jumper, Charcoal", "B0CJM7NCG2"], ["Jeans", "Levi's 501 Original Fit Jeans, One Wash", "B001QOC56Q"], ["Boots", "Bruno Marc Suede Chukka Boots, Dark Brown", "B015EW2MH2"], ["Cap", "Plain Cotton Baseball Cap, Grey", "B08JPV8XD8"]]]
 ];
 
+const D19 = [
+  ["1 · The Robot", [["Coat", "COOFANDY Wool Blend Coat, Camel", "B0D9B6CN6G"], ["Top", "Jack & Jones Emil Roll Neck, Black", "B07VGZHJ1R"], ["Trousers", "Amazon Essentials Slim Dress Trousers, Dark Grey", "B096YRY6LL"], ["Shoes", "Bruno Marc Cap-Toe Lace-Up Derby, Dark Brown", "B010TZ0FDW"]]],
+  ["2 · The Alien", [["Jacket", "The North Face Saikuru Jacket, Black", "B0CCSKGV8W"], ["Top", "Nike Club Fleece Hoodie, Grey", "B0DPGMNTWR"], ["Trousers", "Nike Club Cargo Pants, Black", "B07L7S8JY3"], ["Shoes", "New Balance 9060", "B0BSQZ4MJB"]]],
+  ["3 · The Android", [["Jacket", "DECIMAL B31 Leather Jacket, Black", "B09FW5N41Y"], ["Tee", "Fruit of the Loom Super Premium T-Shirt, White", "B00UXFZFGG"], ["Trousers", "Amazon Essentials Straight-Fit Jeans, Black", "B07BJKTXVL"], ["Shoes", "Dr. Martens 1460 Smooth, Black", "B000BNTRKA"]]],
+  ["4 · The Automaton", [["Jacket", "PJ Paul Jones Wool Tweed Blazer", "B0D9VHF285"], ["Top", "COOFANDY Ribbed Knit Polo, Olive", "B0DJZL3LC7"], ["Trousers", "Amazon Essentials Pleated Chino, Stone", "B01N4P8TR9"], ["Shoes", "Bruno Marc Penny Loafers, Tan", "B0G65C28VW"]]],
+  ["5 · The Mech", [["Coat", "COOFANDY Wool Blend Overcoat, Camel", "B0D9B5TZDD"], ["Suit", "HANBANGWEI Double Breasted 2 Piece Suit, Coffee", "B0DNF8G6BM"], ["Shirt", "J.VER Stretch Dress Shirt, White", "B09M872C1M"], ["Tie", "HISDERN Gold Paisley Tie + Pocket Square", "B0B3SZ2973"], ["Shoes", "Bruno Marc Cap-Toe Lace-Up Derby, Dark Brown", "B010TZ0FDW"]]]
+];
+
 /* reels, newest first. id = the old #anchor used in captions (keep them). */
 const REELS = [
+  {id:"ai",       d:D19, n:19, t:"Five AI characters · one city",         s:["oldmoney","street"],    img:"img/d19.jpg",
+   looks:{"1":"img/a1.jpg","2":"img/a2.jpg","3":"img/a3.jpg","4":"img/a4.jpg","5":"img/a5.jpg"}},
   {id:"coats",    d:D18, n:18, t:"London rain · 5 coats, one walk",        s:["casual","weather"],     img:"img/d18.jpg"},
   {id:"upgrade",  d:D17, n:17, t:"Same man. Better clothes. · 5 upgrades", s:["oldmoney","tailoring"], img:"img/d17.jpg"},
   {id:"hood",     d:D16, n:16, t:"Hood season · cigar + hood walk",        s:["casual","weather"],     img:"img/d16.jpg"},
@@ -392,7 +402,7 @@ function reelHTML(r, open){
 }
 const F = REELS[0];
 document.getElementById("feature").innerHTML = `<div class="feature">
-  <img src="${F.img}" alt="Dave in the newest reel: ${esc(F.t)}" width="600" height="800">
+  <img src="${F.img}" alt="The newest reel: ${esc(F.t)}" width="600" height="800">
   <div><div class="caps k">New on the Reels</div><h2>${esc(F.t)}</h2>
   <p>${F.d.length} looks, every piece linked. Comment the number on the reel and I'll send it to you.</p>
   <a class="btn" href="#${F.id}" data-open="${F.id}">Shop the looks</a></div></div>` +
